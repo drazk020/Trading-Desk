@@ -1,0 +1,14 @@
+streamlit[auth]>=1.50
+requests
+truststore   # trust the OS certificate store (antivirus HTTPS scanning, corporate proxies)
+plotly>=5.20
+pandas>=2.0
+numpy>=1.26
+yfinance>=1.8.0
+anthropic>=0.40
+# Optional: file previews in the Files tab (PDF viewer, Excel sheets, PowerPoint outlines)
+streamlit[pdf]
+openpyxl
+python-pptx
+# Needed only when [storage] backend = "s3" (cloud file storage for a live site)
+boto3

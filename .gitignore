@@ -1,0 +1,10 @@
+.streamlit/secrets.toml
+# Your private documents (Files tab)
+files/
+user_files/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
